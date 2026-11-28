@@ -8,11 +8,11 @@
 
 <br/>
 
-<a href="https://portfolio-liart-iota-mxs8wauefa.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-LAUNCH_%E2%86%97-22D3EE?style=for-the-badge&logo=vercel&logoColor=white&labelColor=020617"/></a>
-<a href="https://www.linkedin.com/in/harshit-singh-dev/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=020617"/></a>
-<a href="https://leetcode.com/u/harshit_singh2007/"><img src="https://img.shields.io/badge/LEETCODE-166%2B_SOLVED-FFA116?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=020617"/></a>
-<a href="mailto:harshit971897@gmail.com"><img src="https://img.shields.io/badge/EMAIL-PING_ME-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=020617"/></a>
-<a href="https://portfolio-liart-iota-mxs8wauefa.vercel.app/resume.pdf"><img src="https://img.shields.io/badge/RESUME-PDF-A855F7?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=020617"/></a>
+<a href="https://portfolio-liart-iota-mxs8wauefa.vercel.app/"><img alt="PORTFOLIO LAUNCH ↗" src="https://img.shields.io/badge/PORTFOLIO-LAUNCH_%E2%86%97-22D3EE?style=for-the-badge&logo=vercel&logoColor=white&labelColor=020617"/></a>
+<a href="https://www.linkedin.com/in/harshit-singh-dev/"><img alt="LINKEDIN CONNECT" src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=020617"/></a>
+<a href="https://leetcode.com/u/harshit_singh2007/"><img alt="LEETCODE 166+ SOLVED" src="https://img.shields.io/badge/LEETCODE-166%2B_SOLVED-FFA116?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=020617"/></a>
+<a href="mailto:harshit971897@gmail.com"><img alt="EMAIL PING ME" src="https://img.shields.io/badge/EMAIL-PING_ME-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=020617"/></a>
+<a href="https://portfolio-liart-iota-mxs8wauefa.vercel.app/resume.pdf"><img alt="RESUME PDF" src="https://img.shields.io/badge/RESUME-PDF-A855F7?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=020617"/></a>
 
 <br/><br/>
 
@@ -20,7 +20,7 @@
 
 </div>
 
-<img src="./assets/divider.svg" width="100%"/>
+<img alt="" src="./assets/divider.svg" width="100%"/>
 
 ## `> whoami`
 
@@ -36,7 +36,7 @@ const harshit = {
 };
 ```
 
-<img src="./assets/divider.svg" width="100%"/>
+<img alt="" src="./assets/divider.svg" width="100%"/>
 
 ## `> ls ./tech-stack`
 
@@ -44,15 +44,15 @@ const harshit = {
 
 | Layer | Stack |
 | :---: | :---: |
-| **Languages** | <img src="https://skillicons.dev/icons?i=cpp,c,js,ts,py,postgres&theme=dark" height="44"/> |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite,html,css&theme=dark" height="44"/> |
-| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,prisma&theme=dark" height="44"/> <img src="https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white" height="44"/> |
-| **Data & AI** | <img src="https://skillicons.dev/icons?i=mongodb,postgres,sklearn&theme=dark" height="44"/> <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white" height="44"/> |
-| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel&theme=dark" height="44"/> |
+| **Languages** | <img alt="Tech icons: cpp, c, js, ts, py, postgres" src="https://skillicons.dev/icons?i=cpp,c,js,ts,py,postgres&theme=dark" height="44"/> |
+| **Frontend** | <img alt="Tech icons: react, nextjs, tailwind, vite, html, css" src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite,html,css&theme=dark" height="44"/> |
+| **Backend** | <img alt="Tech icons: nodejs, express, fastapi, prisma" src="https://skillicons.dev/icons?i=nodejs,express,fastapi,prisma&theme=dark" height="44"/> <img alt="Socket.IO" src="https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white" height="44"/> |
+| **Data & AI** | <img alt="Tech icons: mongodb, postgres, sklearn" src="https://skillicons.dev/icons?i=mongodb,postgres,sklearn&theme=dark" height="44"/> <img alt="Cloudinary" src="https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white" height="44"/> |
+| **Tools** | <img alt="Tech icons: git, github, vscode, postman, vercel" src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel&theme=dark" height="44"/> |
 
 </div>
 
-<img src="./assets/divider.svg" width="100%"/>
+<img alt="" src="./assets/divider.svg" width="100%"/>
 
 ## `> ./deploy --featured`
 
@@ -63,8 +63,8 @@ const harshit = {
 <img src="./assets/arch-swasthflow.svg" width="100%" alt="SwasthFlow architecture"/>
 
 <p>
-<a href="https://swasthflow.me/"><img src="https://img.shields.io/badge/LIVE_SITE-swasthflow.me-22C55E?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=020617"/></a>
-<a href="https://github.com/harshitsingh2007/hospital-management-webside"><img src="https://img.shields.io/badge/SOURCE-CODE-22D3EE?style=for-the-badge&logo=github&logoColor=white&labelColor=020617"/></a>
+<a href="https://swasthflow.me/"><img alt="LIVE SITE swasthflow.me" src="https://img.shields.io/badge/LIVE_SITE-swasthflow.me-22C55E?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=020617"/></a>
+<a href="https://github.com/harshitsingh2007/hospital-management-webside"><img alt="SOURCE CODE" src="https://img.shields.io/badge/SOURCE-CODE-22D3EE?style=for-the-badge&logo=github&logoColor=white&labelColor=020617"/></a>
 </p>
 
 `React 18` `Vite` `Tailwind` `Node.js` `Express` `Socket.IO` `PostgreSQL` `Prisma` `JWT` `FastAPI` `Scikit-Learn` `Nodemailer`
@@ -79,8 +79,8 @@ Full-stack e-commerce marketplace — 50+ product MERN storefront, JWT cart auth
 
 <img src="./assets/arch-codecrafts.svg" width="100%" alt="CODE-CRAFTS architecture"/>
 
-<a href="https://code-crafts-frontend.vercel.app"><img src="https://img.shields.io/badge/LIVE-22C55E?style=for-the-badge&logo=vercel&logoColor=white&labelColor=020617"/></a>
-<a href="https://github.com/harshitsingh2007/codeCrafts-frontend"><img src="https://img.shields.io/badge/SOURCE-22D3EE?style=for-the-badge&logo=github&logoColor=white&labelColor=020617"/></a>
+<a href="https://code-crafts-frontend.vercel.app"><img alt="LIVE" src="https://img.shields.io/badge/LIVE-22C55E?style=for-the-badge&logo=vercel&logoColor=white&labelColor=020617"/></a>
+<a href="https://github.com/harshitsingh2007/codeCrafts-frontend"><img alt="SOURCE" src="https://img.shields.io/badge/SOURCE-22D3EE?style=for-the-badge&logo=github&logoColor=white&labelColor=020617"/></a>
 
 </td>
 <td width="50%" valign="top">
@@ -91,14 +91,14 @@ AI-powered adaptive learning platform — AI tutor, adaptive roadmaps, live Sock
 
 <img src="./assets/arch-nextnova.svg" width="100%" alt="NEXTNOVA architecture"/>
 
-<a href="https://next-nova-main.vercel.app"><img src="https://img.shields.io/badge/LIVE-22C55E?style=for-the-badge&logo=vercel&logoColor=white&labelColor=020617"/></a>
-<a href="https://github.com/harshitsingh2007/NextNova"><img src="https://img.shields.io/badge/SOURCE-22D3EE?style=for-the-badge&logo=github&logoColor=white&labelColor=020617"/></a>
+<a href="https://next-nova-main.vercel.app"><img alt="LIVE" src="https://img.shields.io/badge/LIVE-22C55E?style=for-the-badge&logo=vercel&logoColor=white&labelColor=020617"/></a>
+<a href="https://github.com/harshitsingh2007/NextNova"><img alt="SOURCE" src="https://img.shields.io/badge/SOURCE-22D3EE?style=for-the-badge&logo=github&logoColor=white&labelColor=020617"/></a>
 
 </td>
 </tr>
 </table>
 
-<img src="./assets/divider.svg" width="100%"/>
+<img alt="" src="./assets/divider.svg" width="100%"/>
 
 ## `> cat impact.log`
 
@@ -106,22 +106,22 @@ AI-powered adaptive learning platform — AI tutor, adaptive roadmaps, live Sock
   <img src="./assets/dashboard.svg" width="100%" alt="Impact dashboard"/>
 </div>
 
-<img src="./assets/divider.svg" width="100%"/>
+<img alt="" src="./assets/divider.svg" width="100%"/>
 
 ## `> git log --stats`
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=harshitsingh2007&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true&bg_color=020617&title_color=22d3ee&icon_color=a855f7&text_color=e2e8f0" height="175"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshitsingh2007&layout=donut&theme=tokyonight&hide_border=true&langs_count=6&bg_color=020617&title_color=22d3ee&text_color=e2e8f0" height="175"/>
+<img alt="GitHub stats card" src="https://github-readme-stats.vercel.app/api?username=harshitsingh2007&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true&bg_color=020617&title_color=22d3ee&icon_color=a855f7&text_color=e2e8f0" height="175"/>
+<img alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshitsingh2007&layout=donut&theme=tokyonight&hide_border=true&langs_count=6&bg_color=020617&title_color=22d3ee&text_color=e2e8f0" height="175"/>
 
-<img src="https://streak-stats.demolab.com?user=harshitsingh2007&theme=tokyonight&hide_border=true&background=020617&ring=A855F7&fire=22D3EE&currStreakLabel=22D3EE" width="80%"/>
+<img alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=harshitsingh2007&theme=tokyonight&hide_border=true&background=020617&ring=A855F7&fire=22D3EE&currStreakLabel=22D3EE" width="80%"/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=harshitsingh2007&theme=tokyonight" width="100%"/>
+<img alt="GitHub profile summary and contributions chart" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=harshitsingh2007&theme=tokyonight" width="100%"/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=harshitsingh2007&theme=tokyonight" width="32%"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=harshitsingh2007&theme=tokyonight" width="32%"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=harshitsingh2007&theme=tokyonight&utcOffset=5.5" width="32%"/>
+<img alt="Repositories per language" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=harshitsingh2007&theme=tokyonight" width="32%"/>
+<img alt="Most committed languages" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=harshitsingh2007&theme=tokyonight" width="32%"/>
+<img alt="Commits by hour of day (IST)" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=harshitsingh2007&theme=tokyonight&utcOffset=5.5" width="32%"/>
 
 </div>
 
@@ -141,7 +141,7 @@ AI-powered adaptive learning platform — AI tutor, adaptive roadmaps, live Sock
   <img src="https://raw.githubusercontent.com/harshitsingh2007/harshitsingh2007/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake"/>
 </div>
 
-<img src="./assets/divider.svg" width="100%"/>
+<img alt="" src="./assets/divider.svg" width="100%"/>
 
 ## `> history --timeline`
 
@@ -151,14 +151,14 @@ AI-powered adaptive learning platform — AI tutor, adaptive roadmaps, live Sock
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/🏅_TOP_15-NATIONAL_HACKATHON_·_GNDEC-A855F7?style=for-the-badge&labelColor=020617"/>
-<img src="https://img.shields.io/badge/🏅_TOP_15-INTERNAL_HACKATHON-22D3EE?style=for-the-badge&labelColor=020617"/>
-<img src="https://img.shields.io/badge/⭐_4_STAR-HACKERRANK_C%2B%2B-22C55E?style=for-the-badge&labelColor=020617"/>
-<img src="https://img.shields.io/badge/🛡️_CERT-CYBERSECURITY_FUNDAMENTALS-F472B6?style=for-the-badge&labelColor=020617"/>
+<img alt="🏅 TOP 15 NATIONAL HACKATHON · GNDEC" src="https://img.shields.io/badge/🏅_TOP_15-NATIONAL_HACKATHON_·_GNDEC-A855F7?style=for-the-badge&labelColor=020617"/>
+<img alt="🏅 TOP 15 INTERNAL HACKATHON" src="https://img.shields.io/badge/🏅_TOP_15-INTERNAL_HACKATHON-22D3EE?style=for-the-badge&labelColor=020617"/>
+<img alt="⭐ 4 STAR HACKERRANK C++" src="https://img.shields.io/badge/⭐_4_STAR-HACKERRANK_C%2B%2B-22C55E?style=for-the-badge&labelColor=020617"/>
+<img alt="🛡️ CERT CYBERSECURITY FUNDAMENTALS" src="https://img.shields.io/badge/🛡️_CERT-CYBERSECURITY_FUNDAMENTALS-F472B6?style=for-the-badge&labelColor=020617"/>
 
 </div>
 
-<img src="./assets/divider.svg" width="100%"/>
+<img alt="" src="./assets/divider.svg" width="100%"/>
 
 <div align="center">
 
@@ -166,11 +166,11 @@ AI-powered adaptive learning platform — AI tutor, adaptive roadmaps, live Sock
 
 **Got an idea or a role in mind? Let's build something that ships.**
 
-<a href="https://portfolio-liart-iota-mxs8wauefa.vercel.app/#contact"><img src="https://img.shields.io/badge/OPEN_A_CHANNEL-22D3EE?style=for-the-badge&logo=rocket&logoColor=white&labelColor=020617"/></a>
-<a href="https://www.linkedin.com/in/harshit-singh-dev/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=020617"/></a>
+<a href="https://portfolio-liart-iota-mxs8wauefa.vercel.app/#contact"><img alt="OPEN A CHANNEL" src="https://img.shields.io/badge/OPEN_A_CHANNEL-22D3EE?style=for-the-badge&logo=rocket&logoColor=white&labelColor=020617"/></a>
+<a href="https://www.linkedin.com/in/harshit-singh-dev/"><img alt="LINKEDIN" src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=020617"/></a>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:22d3ee,50:a855f7,100:020617&section=footer&text=END%20OF%20TRANSMISSION&fontSize=18&fontColor=e2e8f0&fontAlignY=72" width="100%"/>
+<img alt="" src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:22d3ee,50:a855f7,100:020617&section=footer&text=END%20OF%20TRANSMISSION&fontSize=18&fontColor=e2e8f0&fontAlignY=72" width="100%"/>
 
 </div>
