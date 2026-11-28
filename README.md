@@ -27,7 +27,6 @@
 ```ts
 const harshit = {
   role:       "Full-Stack Developer",
-  education:  "BCA @ Geeta University — final year",
   location:   "Panipat, Haryana, IN",
   shipping:   ["SwasthFlow (HMS + AI)", "CODE-CRAFTS", "NEXTNOVA"],
   focus:      ["DSA & C++", "System Design", "Backend Architecture", "AI-Powered Apps"],
@@ -172,7 +171,7 @@ AI-powered adaptive learning platform — AI tutor, adaptive roadmaps, live Sock
 ## `> history --timeline`
 
 <div align="center">
-  <img src="./assets/timeline.svg" width="100%" alt="Timeline: 2024 started BCA at Geeta University; Jun 2025 intern at Geeta Technical Hub; Jul 2025 shipped CODE-CRAFTS; Nov 2025 Top 15 at GNDEC National Hackathon; Apr 2026 shipped NEXTNOVA and Top 15 at internal hackathon; Jun 2026 intern at Software Services and Solutions; Nov 2026 SwasthFlow live."/>
+  <img src="./assets/timeline.svg" width="100%" alt="Timeline: Jun 2025 intern at Geeta Technical Hub; Jul 2025 shipped CODE-CRAFTS; Nov 2025 Top 15 at GNDEC National Hackathon; Apr 2026 shipped NEXTNOVA and Top 15 at internal hackathon; Jun 2026 intern at Software Services and Solutions; Nov 2026 SwasthFlow live."/>
 </div>
 
 <div align="center">
