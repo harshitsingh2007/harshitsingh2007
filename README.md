@@ -27,7 +27,7 @@
 ```ts
 const harshit = {
   role:       "Full-Stack Developer",
-  education:  "BCA @ Geeta University (CGPA 8.05) — final year",
+  education:  "BCA @ Geeta University — final year",
   location:   "Panipat, Haryana, IN",
   shipping:   ["SwasthFlow (HMS + AI)", "CODE-CRAFTS", "NEXTNOVA"],
   focus:      ["DSA & C++", "System Design", "Backend Architecture", "AI-Powered Apps"],
@@ -107,7 +107,7 @@ AI-powered adaptive learning platform — AI tutor, adaptive roadmaps, live Sock
 ## `> cat impact.log`
 
 <div align="center">
-  <img src="./assets/dashboard.svg" width="100%" alt="Impact dashboard: 166+ LeetCode problems solved (122 easy, 40 medium, 4 hard), 25 public repos, 8+ projects shipped, Top 15 in two hackathons, CGPA 8.05. Internship metrics: 25+ REST APIs integrated, 20+ reusable components, 15+ dynamic routes, 50+ issues resolved, 3+ Next.js apps shipped, 35% faster page loads."/>
+  <img src="./assets/dashboard.svg" width="100%" alt="Impact dashboard: 166+ LeetCode problems solved (122 easy, 40 medium, 4 hard), 25 public repos, 8+ projects shipped, Top 15 in two hackathons, 2 internships. Internship metrics: 25+ REST APIs integrated, 20+ reusable components, 15+ dynamic routes, 50+ issues resolved, 3+ Next.js apps shipped, 35% faster page loads."/>
 </div>
 
 <img alt="" src="./assets/divider.svg" width="100%"/>
