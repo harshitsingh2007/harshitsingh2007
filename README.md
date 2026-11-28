@@ -60,19 +60,7 @@ const harshit = {
 
 > Multi-tenant clinical queue & AI wait-time platform — coordinates patient triage, doctor desks, front-desk kiosks and admin telemetry with Socket.IO queues and FastAPI wait-time prediction.
 
-```mermaid
-%%{init: {'theme':'dark', 'themeVariables': {'primaryColor':'#0f172a','primaryTextColor':'#e2e8f0','primaryBorderColor':'#22d3ee','lineColor':'#a855f7','fontFamily':'monospace'}}}%%
-flowchart LR
-    P([🧑 Patient Portal]):::c --> GW
-    D([🩺 Doctor Desk]):::c --> GW
-    K([🖥️ Front-desk Kiosk]):::c --> GW
-    A([📊 Admin Telemetry]):::c --> GW
-    GW{{Express API + JWT<br/>tenant isolation}} --> Q[[Priority min-heap queue<br/>Socket.IO rooms]]
-    GW --> DB[(PostgreSQL · Prisma)]
-    Q --> ML[🤖 FastAPI · Scikit-Learn<br/>wait-time prediction]
-    ML --> Q
-    classDef c fill:#020617,stroke:#22d3ee,color:#e2e8f0
-```
+<img src="./assets/arch-swasthflow.svg" width="100%" alt="SwasthFlow architecture"/>
 
 <p>
 <a href="https://swasthflow.me/"><img src="https://img.shields.io/badge/LIVE_SITE-swasthflow.me-22C55E?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=020617"/></a>
@@ -89,15 +77,7 @@ flowchart LR
 
 Full-stack e-commerce marketplace — 50+ product MERN storefront, JWT cart auth, Cloudinary media uploads, admin CRUD dashboard and AI recommendations.
 
-```mermaid
-%%{init: {'theme':'dark'}}%%
-flowchart TD
-    UI[React Storefront] --> API[Node · Express REST]
-    Admin[Admin Dashboard] --> API
-    API --> DB[(MongoDB)]
-    API --> CDN[Cloudinary]
-    API --> AI[AI Recommendations]
-```
+<img src="./assets/arch-codecrafts.svg" width="100%" alt="CODE-CRAFTS architecture"/>
 
 <a href="https://code-crafts-frontend.vercel.app"><img src="https://img.shields.io/badge/LIVE-22C55E?style=for-the-badge&logo=vercel&logoColor=white&labelColor=020617"/></a>
 <a href="https://github.com/harshitsingh2007/codeCrafts-frontend"><img src="https://img.shields.io/badge/SOURCE-22D3EE?style=for-the-badge&logo=github&logoColor=white&labelColor=020617"/></a>
@@ -109,15 +89,7 @@ flowchart TD
 
 AI-powered adaptive learning platform — AI tutor, adaptive roadmaps, live Socket.IO multiplayer quiz battles, XP streaks and student analytics.
 
-```mermaid
-%%{init: {'theme':'dark'}}%%
-flowchart TD
-    S[Student Dashboard] --> AI[AI Tutor · Roadmaps]
-    S --> Q[Quiz Arena · Socket.IO]
-    Q --> XP[XP · Streaks · Leaderboards]
-    AI --> DB[(MongoDB)]
-    Q --> DB
-```
+<img src="./assets/arch-nextnova.svg" width="100%" alt="NEXTNOVA architecture"/>
 
 <a href="https://next-nova-main.vercel.app"><img src="https://img.shields.io/badge/LIVE-22C55E?style=for-the-badge&logo=vercel&logoColor=white&labelColor=020617"/></a>
 <a href="https://github.com/harshitsingh2007/NextNova"><img src="https://img.shields.io/badge/SOURCE-22D3EE?style=for-the-badge&logo=github&logoColor=white&labelColor=020617"/></a>
