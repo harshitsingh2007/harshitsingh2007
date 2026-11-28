@@ -60,7 +60,7 @@ const harshit = {
 
 > Multi-tenant clinical queue & AI wait-time platform — coordinates patient triage, doctor desks, front-desk kiosks and admin telemetry with Socket.IO queues and FastAPI wait-time prediction.
 
-<img src="./assets/arch-swasthflow.svg" width="100%" alt="SwasthFlow architecture"/>
+<img src="./assets/arch-swasthflow.svg" width="100%" alt="SwasthFlow architecture: patient portal, doctor desk, front-desk kiosk and admin telemetry clients call an Express API gateway (JWT, tenant isolation), which feeds a Socket.IO priority min-heap queue and PostgreSQL via Prisma; a FastAPI Scikit-Learn service predicts wait times."/>
 
 <p>
 <a href="https://swasthflow.me/"><img alt="LIVE SITE swasthflow.me" src="https://img.shields.io/badge/LIVE_SITE-swasthflow.me-22C55E?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=020617"/></a>
@@ -77,7 +77,7 @@ const harshit = {
 
 Full-stack e-commerce marketplace — 50+ product MERN storefront, JWT cart auth, Cloudinary media uploads, admin CRUD dashboard and AI recommendations.
 
-<img src="./assets/arch-codecrafts.svg" width="100%" alt="CODE-CRAFTS architecture"/>
+<img src="./assets/arch-codecrafts.svg" width="100%" alt="CODE-CRAFTS architecture: React storefront and admin dashboard call a Node/Express REST API with JWT auth, backed by MongoDB, Cloudinary media and an AI recommendation engine."/>
 
 <a href="https://code-crafts-frontend.vercel.app"><img alt="LIVE" src="https://img.shields.io/badge/LIVE-22C55E?style=for-the-badge&logo=vercel&logoColor=white&labelColor=020617"/></a>
 <a href="https://github.com/harshitsingh2007/codeCrafts-frontend"><img alt="SOURCE" src="https://img.shields.io/badge/SOURCE-22D3EE?style=for-the-badge&logo=github&logoColor=white&labelColor=020617"/></a>
@@ -89,7 +89,7 @@ Full-stack e-commerce marketplace — 50+ product MERN storefront, JWT cart auth
 
 AI-powered adaptive learning platform — AI tutor, adaptive roadmaps, live Socket.IO multiplayer quiz battles, XP streaks and student analytics.
 
-<img src="./assets/arch-nextnova.svg" width="100%" alt="NEXTNOVA architecture"/>
+<img src="./assets/arch-nextnova.svg" width="100%" alt="NEXTNOVA architecture: Next.js student dashboard connects to an AI tutor with adaptive roadmaps and a Socket.IO multiplayer quiz arena with XP, streaks and leaderboards, backed by Node and MongoDB."/>
 
 <a href="https://next-nova-main.vercel.app"><img alt="LIVE" src="https://img.shields.io/badge/LIVE-22C55E?style=for-the-badge&logo=vercel&logoColor=white&labelColor=020617"/></a>
 <a href="https://github.com/harshitsingh2007/NextNova"><img alt="SOURCE" src="https://img.shields.io/badge/SOURCE-22D3EE?style=for-the-badge&logo=github&logoColor=white&labelColor=020617"/></a>
@@ -103,7 +103,7 @@ AI-powered adaptive learning platform — AI tutor, adaptive roadmaps, live Sock
 ## `> cat impact.log`
 
 <div align="center">
-  <img src="./assets/dashboard.svg" width="100%" alt="Impact dashboard"/>
+  <img src="./assets/dashboard.svg" width="100%" alt="Impact dashboard: 166+ LeetCode problems solved (122 easy, 40 medium, 4 hard), 25 public repos, 8+ projects shipped, Top 15 in two hackathons, CGPA 8.05. Internship metrics: 25+ REST APIs integrated, 20+ reusable components, 15+ dynamic routes, 50+ issues resolved, 3+ Next.js apps shipped, 35% faster page loads."/>
 </div>
 
 <img alt="" src="./assets/divider.svg" width="100%"/>
@@ -146,7 +146,7 @@ AI-powered adaptive learning platform — AI tutor, adaptive roadmaps, live Sock
 ## `> history --timeline`
 
 <div align="center">
-  <img src="./assets/timeline.svg" width="100%" alt="Mission log timeline"/>
+  <img src="./assets/timeline.svg" width="100%" alt="Timeline: 2024 started BCA at Geeta University; Jun 2025 intern at Geeta Technical Hub; Jul 2025 shipped CODE-CRAFTS; Nov 2025 Top 15 at GNDEC National Hackathon; Apr 2026 shipped NEXTNOVA and Top 15 at internal hackathon; Jun 2026 intern at Software Services and Solutions; Nov 2026 SwasthFlow live."/>
 </div>
 
 <div align="center">
