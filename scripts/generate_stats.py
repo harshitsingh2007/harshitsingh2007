@@ -11,7 +11,7 @@ TOKEN = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
 OUT = sys.argv[1] if len(sys.argv) > 1 else "output"
 MONO = "'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace"
 SANS = "'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif"
-EXCLUDE = {"Jupyter Notebook"}
+EXCLUDE = set()
 
 QUERY = """
 query($login: String!) {
