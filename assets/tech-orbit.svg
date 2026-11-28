@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-label="Tech I love">
+<defs><radialGradient id="core"><stop offset="0" stop-color="#a855f7" stop-opacity="0.9"/><stop offset="0.6" stop-color="#22d3ee" stop-opacity="0.25"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#1e293b"/></pattern>
+<filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="1000" height="560" rx="18" fill="#020617"/><rect width="1000" height="560" rx="18" fill="url(#dots)"/>
+<rect x="0.5" y="0.5" width="999" height="559" rx="18" fill="none" stroke="#f472b6" stroke-opacity="0.35"/>
+<circle cx="30" cy="36" r="5" fill="#22c55e"><animate attributeName="opacity" values="1;0.3;1" dur="1.4s" repeatCount="indefinite"/></circle>
+<text x="44" y="41" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="15" font-weight="700" letter-spacing="3" fill="#e2e8f0">TECH.ORBIT</text>
+<text x="976" y="41" text-anchor="end" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="11" fill="#64748b">tools I love building with</text>
+<rect x="28" y="98" width="4" height="40" rx="2" fill="#22d3ee"/><text x="42" y="110" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="11" letter-spacing="2" fill="#22d3ee">INNER ORBIT</text><text x="42" y="130" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="700" fill="#e2e8f0">Languages</text><rect x="28" y="158" width="4" height="40" rx="2" fill="#a855f7"/><text x="42" y="170" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="11" letter-spacing="2" fill="#a855f7">MID ORBIT</text><text x="42" y="190" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="700" fill="#e2e8f0">Frontend · Backend</text><rect x="28" y="218" width="4" height="40" rx="2" fill="#f472b6"/><text x="42" y="230" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="11" letter-spacing="2" fill="#f472b6">OUTER ORBIT</text><text x="42" y="250" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="700" fill="#e2e8f0">Data · AI · Tools</text>
+<circle cx="500" cy="290" r="70" fill="url(#core)"><animate attributeName="r" values="62;76;62" dur="3s" repeatCount="indefinite"/></circle>
+<circle cx="500" cy="290" r="36" fill="#020617" stroke="#22d3ee" stroke-width="2" filter="url(#glow)"/>
+<text x="500" y="298" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="22" font-weight="800" fill="#f8fafc">HS</text>
+<circle cx="500" cy="290" r="105" fill="none" stroke="#22d3ee" stroke-opacity="0.35" stroke-dasharray="2 6"/><g><animateTransform attributeName="transform" type="rotate" from="0 500 290" to="360 500 290" dur="40s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="rotate" from="0 605.0 290.0" to="-360 605.0 290.0" dur="40s" repeatCount="indefinite"/>
+<rect x="578.6" y="276.0" width="52.8" height="28" rx="14" fill="#0b1222" stroke="#00599C" stroke-opacity="0.9"/>
+<circle cx="591.6" cy="290.0" r="4.5" fill="#00599C"/>
+<text x="612.0" y="294.5" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="12" font-weight="700" fill="#f1f5f9">C++</text></g><g><animateTransform attributeName="transform" type="rotate" from="0 500.0 395.0" to="-360 500.0 395.0" dur="40s" repeatCount="indefinite"/>
+<rect x="447.0" y="381.0" width="106.0" height="28" rx="14" fill="#0b1222" stroke="#F7DF1E" stroke-opacity="0.9"/>
+<circle cx="460.0" cy="395.0" r="4.5" fill="#F7DF1E"/>
+<text x="507.0" y="399.5" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="12" font-weight="700" fill="#f1f5f9">JavaScript</text></g><g><animateTransform attributeName="transform" type="rotate" from="0 395.0 290.0" to="-360 395.0 290.0" dur="40s" repeatCount="indefinite"/>
+<rect x="342.0" y="276.0" width="106.0" height="28" rx="14" fill="#0b1222" stroke="#3178C6" stroke-opacity="0.9"/>
+<circle cx="355.0" cy="290.0" r="4.5" fill="#3178C6"/>
+<text x="402.0" y="294.5" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="12" font-weight="700" fill="#f1f5f9">TypeScript</text></g><g><animateTransform attributeName="transform" type="rotate" from="0 500.0 185.0" to="-360 500.0 185.0" dur="40s" repeatCount="indefinite"/>
+<rect x="462.2" y="171.0" width="75.6" height="28" rx="14" fill="#0b1222" stroke="#3776AB" stroke-opacity="0.9"/>
+<circle cx="475.2" cy="185.0" r="4.5" fill="#3776AB"/>
+<text x="507.0" y="189.5" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="12" font-weight="700" fill="#f1f5f9">Python</text></g></g><circle cx="500" cy="290" r="175" fill="none" stroke="#a855f7" stroke-opacity="0.35" stroke-dasharray="4 8"/><g><animateTransform attributeName="transform" type="rotate" from="0 500 290" to="-360 500 290" dur="60s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="rotate" from="0 661.2 358.1" to="360 661.2 358.1" dur="60s" repeatCount="indefinite"/>
+<rect x="627.2" y="344.1" width="68.0" height="28" rx="14" fill="#0b1222" stroke="#61DAFB" stroke-opacity="0.9"/>
+<circle cx="640.2" cy="358.1" r="4.5" fill="#61DAFB"/>
+<text x="668.2" y="362.6" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="12" font-weight="700" fill="#f1f5f9">React</text></g><g><animateTransform attributeName="transform" type="rotate" from="0 521.6 463.7" to="360 521.6 463.7" dur="60s" repeatCount="indefinite"/>
+<rect x="480.0" y="449.7" width="83.2" height="28" rx="14" fill="#0b1222" stroke="#ffffff" stroke-opacity="0.9"/>
+<circle cx="493.0" cy="463.7" r="4.5" fill="#ffffff"/>
+<text x="528.6" y="468.2" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="12" font-weight="700" fill="#f1f5f9">Next.js</text></g><g><animateTransform attributeName="transform" type="rotate" from="0 360.4 395.5" to="360 360.4 395.5" dur="60s" repeatCount="indefinite"/>
+<rect x="315.0" y="381.5" width="90.8" height="28" rx="14" fill="#0b1222" stroke="#38BDF8" stroke-opacity="0.9"/>
+<circle cx="328.0" cy="395.5" r="4.5" fill="#38BDF8"/>
+<text x="367.4" y="400.0" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="12" font-weight="700" fill="#f1f5f9">Tailwind</text></g><g><animateTransform attributeName="transform" type="rotate" from="0 338.8 221.9" to="360 338.8 221.9" dur="60s" repeatCount="indefinite"/>
+<rect x="297.2" y="207.9" width="83.2" height="28" rx="14" fill="#0b1222" stroke="#5FA04E" stroke-opacity="0.9"/>
+<circle cx="310.2" cy="221.9" r="4.5" fill="#5FA04E"/>
+<text x="345.8" y="226.4" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="12" font-weight="700" fill="#f1f5f9">Node.js</text></g><g><animateTransform attributeName="transform" type="rotate" from="0 478.4 116.3" to="360 478.4 116.3" dur="60s" repeatCount="indefinite"/>
+<rect x="436.8" y="102.3" width="83.2" height="28" rx="14" fill="#0b1222" stroke="#cbd5e1" stroke-opacity="0.9"/>
+<circle cx="449.8" cy="116.3" r="4.5" fill="#cbd5e1"/>
+<text x="485.4" y="120.8" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="12" font-weight="700" fill="#f1f5f9">Express</text></g><g><animateTransform attributeName="transform" type="rotate" from="0 639.6 184.5" to="360 639.6 184.5" dur="60s" repeatCount="indefinite"/>
+<rect x="590.4" y="170.5" width="98.4" height="28" rx="14" fill="#0b1222" stroke="#e2e8f0" stroke-opacity="0.9"/>
+<circle cx="603.4" cy="184.5" r="4.5" fill="#e2e8f0"/>
+<text x="646.6" y="189.0" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="12" font-weight="700" fill="#f1f5f9">Socket.IO</text></g></g><circle cx="500" cy="290" r="245" fill="none" stroke="#f472b6" stroke-opacity="0.35" stroke-dasharray="6 10"/><g><animateTransform attributeName="transform" type="rotate" from="0 500 290" to="360 500 290" dur="90s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="rotate" from="0 670.7 465.8" to="-360 670.7 465.8" dur="90s" repeatCount="indefinite"/>
+<rect x="617.7" y="451.8" width="106.0" height="28" rx="14" fill="#0b1222" stroke="#4169E1" stroke-opacity="0.9"/>
+<circle cx="630.7" cy="465.8" r="4.5" fill="#4169E1"/>
+<text x="677.7" y="470.3" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="12" font-weight="700" fill="#f1f5f9">PostgreSQL</text></g><g><animateTransform attributeName="transform" type="rotate" from="0 496.4 535.0" to="-360 496.4 535.0" dur="90s" repeatCount="indefinite"/>
+<rect x="458.6" y="521.0" width="75.6" height="28" rx="14" fill="#0b1222" stroke="#5a67d8" stroke-opacity="0.9"/>
+<circle cx="471.6" cy="535.0" r="4.5" fill="#5a67d8"/>
+<text x="503.4" y="539.5" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="12" font-weight="700" fill="#f1f5f9">Prisma</text></g><g><animateTransform attributeName="transform" type="rotate" from="0 324.2 460.7" to="-360 324.2 460.7" dur="90s" repeatCount="indefinite"/>
+<rect x="282.6" y="446.7" width="83.2" height="28" rx="14" fill="#0b1222" stroke="#47A248" stroke-opacity="0.9"/>
+<circle cx="295.6" cy="460.7" r="4.5" fill="#47A248"/>
+<text x="331.2" y="465.2" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="12" font-weight="700" fill="#f1f5f9">MongoDB</text></g><g><animateTransform attributeName="transform" type="rotate" from="0 255.0 286.4" to="-360 255.0 286.4" dur="90s" repeatCount="indefinite"/>
+<rect x="213.4" y="272.4" width="83.2" height="28" rx="14" fill="#0b1222" stroke="#009688" stroke-opacity="0.9"/>
+<circle cx="226.4" cy="286.4" r="4.5" fill="#009688"/>
+<text x="262.0" y="290.9" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="12" font-weight="700" fill="#f1f5f9">FastAPI</text></g><g><animateTransform attributeName="transform" type="rotate" from="0 329.3 114.2" to="-360 329.3 114.2" dur="90s" repeatCount="indefinite"/>
+<rect x="268.7" y="100.2" width="121.2" height="28" rx="14" fill="#0b1222" stroke="#F7931E" stroke-opacity="0.9"/>
+<circle cx="281.7" cy="114.2" r="4.5" fill="#F7931E"/>
+<text x="336.3" y="118.7" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="12" font-weight="700" fill="#f1f5f9">Scikit-Learn</text></g><g><animateTransform attributeName="transform" type="rotate" from="0 503.6 45.0" to="-360 503.6 45.0" dur="90s" repeatCount="indefinite"/>
+<rect x="477.2" y="31.0" width="52.8" height="28" rx="14" fill="#0b1222" stroke="#F05032" stroke-opacity="0.9"/>
+<circle cx="490.2" cy="45.0" r="4.5" fill="#F05032"/>
+<text x="510.6" y="49.5" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="12" font-weight="700" fill="#f1f5f9">Git</text></g><g><animateTransform attributeName="transform" type="rotate" from="0 675.8 119.3" to="-360 675.8 119.3" dur="90s" repeatCount="indefinite"/>
+<rect x="634.2" y="105.3" width="83.2" height="28" rx="14" fill="#0b1222" stroke="#FF6C37" stroke-opacity="0.9"/>
+<circle cx="647.2" cy="119.3" r="4.5" fill="#FF6C37"/>
+<text x="682.8" y="123.8" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="12" font-weight="700" fill="#f1f5f9">Postman</text></g><g><animateTransform attributeName="transform" type="rotate" from="0 745.0 293.6" to="-360 745.0 293.6" dur="90s" repeatCount="indefinite"/>
+<rect x="707.2" y="279.6" width="75.6" height="28" rx="14" fill="#0b1222" stroke="#ffffff" stroke-opacity="0.9"/>
+<circle cx="720.2" cy="293.6" r="4.5" fill="#ffffff"/>
+<text x="752.0" y="298.1" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="12" font-weight="700" fill="#f1f5f9">Vercel</text></g></g>
+</svg>

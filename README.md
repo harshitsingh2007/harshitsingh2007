@@ -38,9 +38,13 @@ const harshit = {
 
 <img alt="" src="./assets/divider.svg" width="100%"/>
 
-## `> ls ./tech-stack`
+## `> ls ./tech-i-love`
 
 <div align="center">
+
+<img src="./assets/tech-orbit.svg" width="100%" alt="Tech I love, in orbit: languages C++, JavaScript, TypeScript, Python; frontend and backend React, Next.js, Tailwind, Node.js, Express, Socket.IO; data, AI and tools PostgreSQL, Prisma, MongoDB, FastAPI, Scikit-Learn, Git, Postman, Vercel."/>
+
+<br/><br/>
 
 | Layer | Stack |
 | :---: | :---: |
@@ -108,22 +112,52 @@ AI-powered adaptive learning platform — AI tutor, adaptive roadmaps, live Sock
 
 <img alt="" src="./assets/divider.svg" width="100%"/>
 
-## `> git log --stats`
+## `> lang --most-used`
 
 <div align="center">
 
-<img alt="GitHub stats card" src="https://github-readme-stats.vercel.app/api?username=harshitsingh2007&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true&bg_color=020617&title_color=22d3ee&icon_color=a855f7&text_color=e2e8f0" height="175"/>
-<img alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshitsingh2007&layout=donut&theme=tokyonight&hide_border=true&langs_count=6&bg_color=020617&title_color=22d3ee&text_color=e2e8f0" height="175"/>
+<img src="https://raw.githubusercontent.com/harshitsingh2007/harshitsingh2007/output/languages.svg" width="100%" alt="Most used languages by bytes across owned repositories (auto-updated)"/>
 
-<img alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=harshitsingh2007&theme=tokyonight&hide_border=true&background=020617&ring=A855F7&fire=22D3EE&currStreakLabel=22D3EE" width="80%"/>
+<img alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshitsingh2007&layout=donut&theme=tokyonight&hide_border=true&langs_count=6&bg_color=020617&title_color=22d3ee&text_color=e2e8f0" height="190"/>
+<img alt="Most used languages (compact)" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshitsingh2007&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&bg_color=020617&title_color=a855f7&text_color=e2e8f0&card_width=380" height="190"/>
+
+<img alt="Repositories per language" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=harshitsingh2007&theme=tokyonight" width="49%"/>
+<img alt="Most committed languages" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=harshitsingh2007&theme=tokyonight" width="49%"/>
+
+</div>
+
+<img alt="" src="./assets/divider.svg" width="100%"/>
+
+## `> streak --status`
+
+<div align="center">
+
+<img alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=harshitsingh2007&theme=tokyonight&hide_border=true&background=020617&ring=A855F7&fire=22D3EE&currStreakLabel=22D3EE&date_format=M%20j%5B%2C%20Y%5D" width="100%"/>
+
+<img alt="GitHub stats card" src="https://github-readme-stats.vercel.app/api?username=harshitsingh2007&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true&bg_color=020617&title_color=22d3ee&icon_color=a855f7&text_color=e2e8f0" height="180"/>
+<img alt="Commits by hour of day (IST)" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=harshitsingh2007&theme=tokyonight&utcOffset=5.5" height="180"/>
+
+</div>
+
+<img alt="" src="./assets/divider.svg" width="100%"/>
+
+## `> git log --contributions`
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/harshitsingh2007/harshitsingh2007/output/contrib-telemetry.svg" width="100%" alt="Contribution telemetry: contributions in the last year, current and longest streak, active days, best day and a weekly contributions chart (auto-updated)"/>
+
+<img alt="GitHub contribution heatmap" src="https://ghchart.rshah.org/22d3ee/harshitsingh2007" width="100%"/>
 
 <img alt="GitHub profile summary and contributions chart" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=harshitsingh2007&theme=tokyonight" width="100%"/>
 
-<img alt="Repositories per language" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=harshitsingh2007&theme=tokyonight" width="32%"/>
-<img alt="Most committed languages" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=harshitsingh2007&theme=tokyonight" width="32%"/>
-<img alt="Commits by hour of day (IST)" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=harshitsingh2007&theme=tokyonight&utcOffset=5.5" width="32%"/>
+<img src="https://raw.githubusercontent.com/harshitsingh2007/harshitsingh2007/output/profile-night-rainbow.svg" width="100%" alt="3D contribution calendar"/>
+
+<img src="https://raw.githubusercontent.com/harshitsingh2007/harshitsingh2007/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake"/>
 
 </div>
+
+<img alt="" src="./assets/divider.svg" width="100%"/>
 
 ## `> leetcode --live`
 
@@ -131,14 +165,6 @@ AI-powered adaptive learning platform — AI tutor, adaptive roadmaps, live Sock
   <a href="https://leetcode.com/u/harshit_singh2007/">
     <img src="https://leetcard.jacoblin.cool/harshit_singh2007?theme=dark&font=JetBrains%20Mono&ext=heatmap&border=0&radius=12" width="80%" alt="LeetCode stats"/>
   </a>
-</div>
-
-## `> render --3d contributions`
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/harshitsingh2007/harshitsingh2007/output/profile-night-rainbow.svg" width="100%" alt="3D contribution calendar"/>
-  <br/>
-  <img src="https://raw.githubusercontent.com/harshitsingh2007/harshitsingh2007/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake"/>
 </div>
 
 <img alt="" src="./assets/divider.svg" width="100%"/>

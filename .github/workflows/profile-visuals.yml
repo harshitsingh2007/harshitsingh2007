@@ -5,7 +5,7 @@ on:
     - cron: "0 */12 * * *"
   workflow_dispatch:
   push:
-    branches: [main]
+    branches: [main, "devin/**"]
 
 permissions:
   contents: write
@@ -35,6 +35,12 @@ jobs:
         run: |
           mkdir -p output
           cp dist/*.svg profile-3d-contrib/*.svg output/
+
+      - name: Language matrix and contribution telemetry
+        run: python3 scripts/generate_stats.py output
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
 
       - name: Publish to output branch
         uses: crazy-max/ghaction-github-pages@v4
