@@ -156,16 +156,6 @@ AI-powered adaptive learning platform — AI tutor, adaptive roadmaps, live Sock
 
 <img alt="" src="./assets/divider.svg" width="100%"/>
 
-## `> leetcode --live`
-
-<div align="center">
-  <a href="https://leetcode.com/u/harshit_singh2007/">
-    <img src="https://leetcard.jacoblin.cool/harshit_singh2007?theme=dark&font=JetBrains%20Mono&ext=heatmap&border=0&radius=12" width="80%" alt="LeetCode stats"/>
-  </a>
-</div>
-
-<img alt="" src="./assets/divider.svg" width="100%"/>
-
 ## `> history --timeline`
 
 <div align="center">
