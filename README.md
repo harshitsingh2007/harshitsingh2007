@@ -133,9 +133,6 @@ AI-powered adaptive learning platform — AI tutor, adaptive roadmaps, live Sock
 
 <img alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=harshitsingh2007&theme=tokyonight&hide_border=true&background=020617&ring=A855F7&fire=22D3EE&currStreakLabel=22D3EE&date_format=M%20j%5B%2C%20Y%5D" width="100%"/>
 
-<img alt="GitHub stats card" src="https://github-readme-stats.vercel.app/api?username=harshitsingh2007&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true&bg_color=020617&title_color=22d3ee&icon_color=a855f7&text_color=e2e8f0" height="180"/>
-<img alt="Commits by hour of day (IST)" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=harshitsingh2007&theme=tokyonight&utcOffset=5.5" height="180"/>
-
 </div>
 
 <img alt="" src="./assets/divider.svg" width="100%"/>
