@@ -146,8 +146,6 @@ AI-powered adaptive learning platform — AI tutor, adaptive roadmaps, live Sock
 
 <img src="https://raw.githubusercontent.com/harshitsingh2007/harshitsingh2007/output/contrib-telemetry.svg" width="100%" alt="Contribution telemetry: contributions in the last year, current and longest streak, active days, best day and a weekly contributions chart (auto-updated)"/>
 
-<img alt="GitHub contribution heatmap" src="https://ghchart.rshah.org/22d3ee/harshitsingh2007" width="100%"/>
-
 <img alt="GitHub profile summary and contributions chart" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=harshitsingh2007&theme=tokyonight" width="100%"/>
 
 <img src="https://raw.githubusercontent.com/harshitsingh2007/harshitsingh2007/output/profile-night-rainbow.svg" width="100%" alt="3D contribution calendar"/>
