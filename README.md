@@ -147,8 +147,6 @@ AI-powered adaptive learning platform — AI tutor, adaptive roadmaps, live Sock
 
 <img src="https://raw.githubusercontent.com/harshitsingh2007/harshitsingh2007/output/profile-night-rainbow.svg" width="100%" alt="3D contribution calendar"/>
 
-<img src="https://raw.githubusercontent.com/harshitsingh2007/harshitsingh2007/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake"/>
-
 </div>
 
 <img alt="" src="./assets/divider.svg" width="100%"/>
